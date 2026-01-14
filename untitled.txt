@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tết Bính Ngọ 2026 - Website Hoàn Chỉnh</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to bottom, #ffcccc, #ffffcc);
+            color: #333;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+        nav {
+            background-color: #d32f2f;
+            padding: 15px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        nav a {
+            color: white;
+            margin: 0 20px;
+            text-decoration: none;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        .section {
+            display: none;
+            padding: 30px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+        .active {
+            display: block;
+        }
+        header {
+            padding: 20px;
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 12px;
+            margin: 15px 0;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+        footer {
+            background-color: #333;
+            color: white;
+            padding: 15px;
+            margin-top: 40px;
+        }
+        .firework {
+            position: absolute;
+            width: 12px;
+            height: 12px;
+            background: #ffeb3b;
+            border-radius: 50%;
+            animation: explode 2.5s infinite;
+            pointer-events: none;
+        }
+        @keyframes explode {
+            0% { transform: scale(0); opacity: 1; }
+            50% { transform: scale(1.5); opacity: 0.6; }
+            100% { transform: scale(3); opacity: 0; }
+        }
+        table {
+            margin: 20px auto;
+            border-collapse: collapse;
+            width: 80%;
+        }
+        th, td {
+            padding: 12px;
+            border: 1px solid #d32f2f;
+            text-align: center;
+        }
+        th {
+            background: #d32f2f;
+            color: white;
+        }
+        input, button {
+            padding: 10px;
+            margin: 10px;
+            font-size: 16px;
+        }
+        button {
+            background: #d32f2f;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        button:hover {
+            background: #b71c1c;
+        }
+        @media (max-width: 600px) {
+            nav a { display: block; margin: 10px 0; }
+            .section { padding: 15px; }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a onclick="showSection('home')">Trang Chủ</a>
+        <a onclick="showSection('lich')">Lịch Tết</a>
+        <a onclick="showSection('truyen-thong')">Truyền Thống</a>
+        <a onclick="showSection('cong-thuc')">Công Thức</a>
+        <a onclick="showSection('chuc-mung')">Lời Chúc</a>
+    </nav>
+    
+    <!-- Trang Chủ -->
+    <div id="home" class="section active">
+        <header>
+            <h1>Chào Mừng Tết Bính Ngọ 2026!</h1>
+            <p>Khám phá lịch Tết, phong tục, món ăn truyền thống và gửi lời chúc may mắn cho năm Ngựa mạnh mẽ!</p>
+
+<grok-card data-id="0f9283" data-type="image_card"  data-arg-size="LARGE" ></grok-card>
+
+
+
+<grok-card data-id="866151" data-type="image_card"  data-arg-size="LARGE" ></grok-card>
+
+            <h2>Còn bao lâu nữa đến Tết Bính Ngọ?</h2>
+            <p id="countdown" style="font-size: 24px; color: #d32f2f; font-weight: bold;"></p>
+        </header>
+        <section>
+            <h2>Giới Thiệu</h2>
+            <p>Tết Nguyên Đán là lễ hội lớn nhất của dân tộc Việt Nam, đánh dấu sự khởi đầu năm mới theo âm lịch. Năm 2026 là năm **Bính Ngọ** (con Ngựa), tượng trưng cho sự mạnh mẽ, tự do, năng động và tốc độ như ngựa phi nước đại. Tết năm nay rơi vào **17/02/2026** (mùng 1 Tết âm lịch), giao thừa là **16/02/2026**.</p>
+            <p>Âm thanh Tết vui tươi:</p>
+            <audio controls loop>
+                <source src="https://example.com/nhac-tet-vui.mp3" type="audio/mpeg"> <!-- Thay bằng link nhạc Tết thật nếu có -->
+                Trình duyệt không hỗ trợ âm thanh.
+            </audio>
+        </section>
+    </div>
+    
+    <!-- Lịch Tết -->
+    <div id="lich" class="section">
+        <header>
+            <h1>Lịch Tết Nguyên Đán 2026</h1>
+        </header>
+        <section>
+            <h2>Lịch Âm Dương Các Năm Gần Đây</h2>
+            <p><strong>Tết 2026 (Bính Ngọ - Con Ngựa)</strong>: Mùng 1 tháng Giêng âm lịch rơi vào Thứ Ba, ngày 17/02/2026 dương lịch. Giao thừa: 16/02/2026.</p>
+            <table>
+                <tr><th>Năm</th><th>Ngày Dương Lịch (Mùng 1 Tết)</th><th>Con Giáp</th></tr>
+                <tr><td>2026</td><td>17/02 (Thứ Ba)</td><td>Ngựa (Bính Ngọ)</td></tr>
+                <tr><td>2027</td><td>06/02</td><td>Dê (Đinh Mùi)</td></tr>
+                <tr><td>2028</td><td>26/01</td><td>Khỉ (Mậu Thân)</td></tr>
+            </table>
+            <p>Lịch nghỉ Tết chính thức (công chức, viên chức): Thường 9 ngày (bao gồm cuối tuần), từ khoảng 14/02 đến 22/02/2026 – chờ thông báo chính thức từ Chính phủ.</p>
+
+<grok-card data-id="c36ada" data-type="image_card"  data-arg-size="LARGE" ></grok-card>
+
+        </section>
+    </div>
+    
+    <!-- Truyền Thống -->
+    <div id="truyen-thong" class="section">
+        <header>
+            <h1>Phong Tục Truyền Thống Tết Việt Nam</h1>
+        </header>
+        <section>
+            <ul style="list-style: none; padding: 0; text-align: left; max-width: 700px; margin: auto;">
+                <li><strong>Dọn dẹp nhà cửa (trước 23 tháng Chạp)</strong>: Loại bỏ bụi bẩn, xua đuổi điều xui xẻo, đón may mắn.</li>
+                <li><strong>Cúng ông Công ông Táo (23 tháng Chạp)</strong>: Tiễn Táo Quân về trời báo cáo việc nhà.</li>
+                <li><strong>Thăm mộ tổ tiên</strong>: Dọn mộ phần, mời ông bà về ăn Tết.</li>
+                <li><strong>Gói bánh chưng/bánh tét</strong>: Biểu tượng đất trời, sum vầy gia đình.</li>
+                <li><strong>Chưng hoa Tết</strong>: Hoa đào miền Bắc (may mắn, ấm áp), hoa mai miền Nam (phú quý), cây quất (tài lộc).</li>
+                <li><strong>Mâm ngũ quả</strong>: Cầu mong ngũ phúc (phúc, lộc, thọ, khang, ninh).</li>
+                <li><strong>Cúng giao thừa & tất niên</strong>: Tạ ơn tổ tiên, đón năm mới.</li>
+                <li><strong>Xông đất/mừng tuổi/lì xì</strong>: Người đầu tiên bước vào nhà mang may mắn, chúc sức khỏe, tiền tài.</li>
+                <li><strong>Đi chùa đầu năm, hái lộc</strong>: Cầu bình an, may mắn.</li>
+            </ul>
+
+<grok-card data-id="d8a9ca" data-type="image_card"  data-arg-size="LARGE" ></grok-card>
+
+
+
+<grok-card data-id="183953" data-type="image_card"  data-arg-size="LARGE" ></grok-card>
+
+        </section>
+    </div>
+    
+    <!-- Công Thức -->
+    <div id="cong-thuc" class="section">
+        <header>
+            <h1>Công Thức Món Ăn Truyền Thống Tết</h1>
+        </header>
+        <section>
+            <h2>Bánh Chưng Lá Dong (Miền Bắc)</h2>
+            <p><strong>Nguyên liệu (khoảng 4-5 bánh)</strong>: 2kg gạo nếp, 500g đậu xanh, 1kg thịt lợn ba chỉ, lá dong, lạt tre, hành, tiêu, muối.</p>
+            <p><strong>Cách làm</strong>:</p>
+            <ol style="text-align: left; max-width: 700px; margin: auto;">
+                <li>Ngâm gạo nếp 8-10 tiếng, vo sạch. Đậu xanh ngâm mềm, hấp chín, giã nhuyễn.</li>
+                <li>Thịt ướp hành, tiêu, muối, đường. Lá dong rửa sạch, lau khô.</li>
+                <li>Gói: Lót 2 lớp lá dong, xếp gạo → đậu → thịt → đậu → gạo. Gói vuông, buộc chặt bằng lạt.</li>
+                <li>Luộc trong nồi lớn 8-10 tiếng (thêm nước nóng khi cạn). Để nguội, treo nơi thoáng.</li>
+            </ol>
+
+<grok-card data-id="b6a86a" data-type="image_card"  data-arg-size="LARGE" ></grok-card>
+
+
+
+<grok-card data-id="e047ec" data-type="image_card"  data-arg-size="LARGE" ></grok-card>
+
+
+            <h2>Thịt Kho Tàu (Miền Nam - Kho Hột Vịt)</h2>
+            <p><strong>Nguyên liệu</strong>: 1kg thịt ba chỉ, 6-8 quả trứng vịt/gà, 1 lít nước dừa tươi, nước mắm, đường, hành tím, tỏi, tiêu.</p>
+            <p><strong>Cách làm</strong>:</p>
+            <ol style="text-align: left; max-width: 700px; margin: auto;">
+                <li>Thịt cắt miếng vừa ăn, ướp nước mắm, đường, tiêu, hành tỏi băm 30-60 phút.</li>
+                <li>Thắng đường tạo màu cánh gián. Cho thịt vào xào săn.</li>
+                <li>Đổ nước dừa ngập mặt, kho lửa nhỏ 1-1.5 tiếng. Thêm trứng luộc bóc vỏ vào kho tiếp 20-30 phút.</li>
+                <li>Nêm nếm vừa miệng (ngọt mặn hài hòa), kho đến khi nước sánh lại.</li>
+            </ol>
+        </section>
+    </div>
+    
+    <!-- Lời Chúc -->
+    <div id="chuc-mung" class="section">
+        <header>
+            <h1>Lời Chúc Tết Bính Ngọ 2026</h1>
+        </header>
+        <section>
+            <p>Nhập tên để nhận lời chúc cá nhân hóa:</p>
+            <input type="text" id="name" placeholder="Tên của bạn">
+            <button onclick="generateWish()">Tạo Lời Chúc</button>
+            <p id="wishOutput" style="font-size: 20px; color: #d32f2f; min-height: 60px;"></p>
+
+<grok-card data-id="440e28" data-type="image_card"  data-arg-size="LARGE" ></grok-card>
+
+        </section>
+    </div>
+    
+    <footer>
+        <p>© 2026 Website Tết Bính Ngọ. Chúc mọi người năm mới mạnh khỏe, phát tài như ngựa phi! 🐎🎆 Liên hệ: example@email.com</p>
+    </footer>
+    
+    <script>
+        function showSection(sectionId) {
+            document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+            document.getElementById(sectionId).classList.add('active');
+        }
+        
+        function createFirework() {
+            const fw = document.createElement('div');
+            fw.className = 'firework';
+            fw.style.left = Math.random() * 100 + 'vw';
+            fw.style.top = Math.random() * 100 + 'vh';
+            document.body.appendChild(fw);
+            setTimeout(() => fw.remove(), 2500);
+        }
+        setInterval(createFirework, 800);
+        
+        function generateWish() {
+            const name = document.getElementById('name').value.trim() || "bạn";
+            const wishes = [
+                `Chúc ${name} năm Bính Ngọ phi như ngựa, tiền vô như nước, sức khỏe dồi dào! 🐎`,
+                `Năm mới 2026 chúc ${name} công việc thuận lợi, gia đình hạnh phúc, vạn sự như ý! 🎉`,
+                `Chúc ${name} tuổi Ngọ mạnh mẽ, vượt mọi khó khăn, tài lộc đầy nhà! 💰`,
+                `Năm Rồng qua, Ngựa đến – chúc ${name} bứt phá thành công, tình duyên viên mãn! ❤️`,
+                `Chúc ${name} và gia đình sum vầy, ăn Tết vui vẻ, năm mới an khang thịnh vượng! 🏡`
+            ];
+            const randomWish = wishes[Math.floor(Math.random() * wishes.length)];
+            document.getElementById('wishOutput').innerText = randomWish;
+        }
+        
+        function countdown() {
+            const tet = new Date("2026-02-17T00:00:00+07:00");
+            const now = new Date();
+            const diff = tet - now;
+            if (diff <= 0) {
+                document.getElementById("countdown").innerText = "Tết Bính Ngọ đã đến rồi! Chúc mừng năm mới! 🎊";
+                return;
+            }
+            const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            document.getElementById("countdown").innerText = `Còn ${days} ngày ${hours} giờ nữa là Tết! 🐎`;
+        }
+        setInterval(countdown, 3600000); // Cập nhật mỗi giờ
+        countdown();
+    </script>
+</body>
+</html>
